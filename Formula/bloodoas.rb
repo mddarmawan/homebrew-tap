@@ -1,24 +1,24 @@
 class Bloodoas < Formula
   desc "Catch breaking OpenAPI changes, explain them, and get a fixed spec"
   homepage "https://github.com/mddarmawan/bloodoas"
-  version "0.13.1"
+  version "0.14.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/mddarmawan/bloodoas/releases/download/v0.13.1/bloodoas-macos-arm64"
-      sha256 "a3d3051f046e19a10a7fff8e9dbf259ed28735d37e7c9fc208e298237a8e056e"
+      url "https://github.com/mddarmawan/bloodoas/releases/download/v0.14.0/bloodoas-macos-arm64"
+      sha256 "d06cf2dd9bb618e00bc330801bd2dea3a73e9457dac159873140fb00fd036311"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/mddarmawan/bloodoas/releases/download/v0.13.1/bloodoas-linux-x64"
-      sha256 "3aa2d68cea139d82ac233b031eaa1a992a3e3161ce760851aac40ed89b34897b"
+      url "https://github.com/mddarmawan/bloodoas/releases/download/v0.14.0/bloodoas-linux-x64"
+      sha256 "94fceaf766b03f599c8b00256543a2d9144cc0c50c4754f002b5d30796223f5c"
     end
     on_arm do
-      url "https://github.com/mddarmawan/bloodoas/releases/download/v0.13.1/bloodoas-linux-arm64"
-      sha256 "2f8a80111938563e5535c9ea474db7add92bc0f9ea6b8d0c96770dce92cb9c37"
+      url "https://github.com/mddarmawan/bloodoas/releases/download/v0.14.0/bloodoas-linux-arm64"
+      sha256 "0b1fa39e9948f5d8c688dbbc170a7c671d7d8903e30aac7965883106eb97b8d9"
     end
   end
 
